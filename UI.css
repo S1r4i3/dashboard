@@ -1,0 +1,437 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: #fff218;
+    color: #071936;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    background: #fff;
+    width: 240px;
+    padding: 20px 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.logo svg {
+    width: 30px;
+    height: 30px;
+    fill: #0a56a2;
+}
+
+.nav {
+    flex-grow: 1;
+}
+
+.nav button,
+.nav a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: none;
+    background: none;
+    color: #596776;
+    font-size: 1rem;
+    padding: 12px 16px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.nav button.active,
+.nav button:hover {
+    background: #0a56a2;
+    color: white;
+}
+
+.nav button svg,
+.nav a svg {
+    width: 18px;
+    height: 18px;
+    stroke: currentColor;
+    stroke-width: 1.8;
+}
+
+.nav button.active svg {
+    stroke: white;
+}
+
+.nav .settings {
+    border: 1px solid #000;
+    color: #596776;
+    font-weight: 400;
+}
+
+main {
+    flex-grow: 1;
+    padding: 25px 30px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0 0 5px 0;
+    font-size: 1.4rem;
+}
+
+header p {
+    margin: 0;
+    color: #596776;
+    font-weight: 600;
+}
+
+.notification {
+    position: relative;
+    cursor: pointer;
+    margin-right: 15px;
+}
+
+.notification svg {
+    width: 28px;
+    height: 28px;
+    stroke: #8994a1;
+    stroke-width: 2;
+    fill: none;
+}
+
+.notification .badge {
+    position: absolute;
+    top: 2px;
+    right: 2px;
+    width: 8px;
+    height: 8px;
+    background: #ff4e4e;
+    border-radius: 50%;
+}
+
+.profile-pic {
+    width: 36px;
+    height: 36px;
+    background: #d8d8d8;
+    border-radius: 50%;
+    margin-left: 10px;
+}
+
+.pic {
+    height: 36px;
+    width: 36px;
+    border-radius: 50%;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+}
+
+.user-info .name {
+    font-weight: 600;
+}
+
+.user-info .id {
+    font-size: 0.75rem;
+    color: #a8a8a8;
+    margin-left: 6px;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    border-radius: 15px;
+    color: white;
+    padding: 20px 25px;
+    flex: 1 1 150px;
+    max-width: 180px;
+}
+
+.card .title {
+    font-weight: 600;
+    font-size: 0.85rem;
+    margin-bottom: 8px;
+}
+
+.card .number {
+    font-size: 2.2rem;
+    font-weight: 700;
+}
+
+.card .subtext {
+    font-size: 0.75rem;
+    margin-top: 6px;
+    opacity: 0.8;
+}
+
+.blue-gradient {
+    background: linear-gradient(135deg, #0082f9, #2988f5);
+}
+
+.green-gradient {
+    background: linear-gradient(135deg, #2eae65, #53bf72);
+}
+
+.orange-gradient {
+    background: linear-gradient(135deg, #f5a52f, #f5b22f);
+}
+
+/* Subject progress and deadlines container */
+.progress-deadline {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.subject-progress {
+    background: white;
+    border-radius: 15px;
+    padding: 25px 30px;
+    flex: 1 1 600px;
+    max-width: 650px;
+}
+
+.subject-progress h2 {
+    margin: 0 0 20px 0;
+    font-weight: 700;
+    font-size: 1.3rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.progress-bar-container {
+    margin-bottom: 15px;
+}
+
+.progress-title {
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-bottom: 4px;
+}
+
+.credits {
+    font-size: 0.75rem;
+    color: #6b778c;
+    margin-bottom: 6px;
+}
+
+.progress-bar-bg {
+    width: 100%;
+    height: 10px;
+    background: #dbe8ff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress-bar-fill {
+    height: 10px;
+    background: #0076ed;
+    border-radius: 10px 0 0 10px;
+}
+
+.grade {
+    float: right;
+    font-weight: 700;
+    border-radius: 50px;
+    font-size: 0.78rem;
+    padding: 0 10px;
+    color: white;
+    line-height: 1.6;
+}
+
+.grade.A {
+    background: #339933;
+}
+
+.grade.Aplus {
+    background: #32cd32;
+}
+
+.grade.Bplus {
+    background: #add8e6;
+    color: #000;
+}
+
+/* Upcoming deadlines card */
+.upcoming-deadlines {
+    background: white;
+    border-radius: 15px;
+    padding: 25px 30px;
+    flex: 1 1 350px;
+    max-width: 380px;
+    display: flex;
+    flex-direction: column;
+}
+
+.upcoming-deadlines h2 {
+    margin: 0 0 20px 0;
+    font-weight: 700;
+    font-size: 1.3rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.deadline-item {
+    background: #f7faff;
+    border-radius: 10px;
+    padding: 15px 20px;
+    margin-bottom: 12px;
+    font-size: 0.9rem;
+    color: #071936;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.deadline-item:last-child {
+    margin-bottom: 20px;
+}
+
+.deadline-title {
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.deadline-desc {
+    font-size: 0.85rem;
+    color: #828e9f;
+}
+
+.deadline-date {
+    position: absolute;
+    right: 18px;
+    top: 18px;
+    font-size: 0.8rem;
+    color: #5c5c5c;
+}
+
+.priority {
+    position: absolute;
+    top: 18px;
+    right: 90px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 12px;
+    text-transform: lowercase;
+    color: white;
+    user-select: none;
+}
+
+.high {
+    background: #f44343;
+}
+
+.medium {
+    background: #f5a52f;
+}
+
+.low {
+    background: #a7a7a7;
+}
+
+.view-assignments {
+    margin-top: auto;
+    padding: 12px;
+    background: #fff218;
+    border-radius: 0 0 15px 15px;
+    font-weight: 700;
+    user-select: none;
+    cursor: pointer;
+    text-align: center;
+}
+
+/* Student Profile card */
+.student-profile {
+    background: white;
+    border-radius: 15px;
+    padding: 25px 30px;
+    max-width: 650px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.student-profile .profile-pic-card {
+    width: 70px;
+    height: 70px;
+    background: #d8d8d8;
+    border-radius: 50%;
+}
+
+.profile-info {
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 10px 40px;
+    width: 100%;
+}
+
+.name {
+    margin-left: 7px;
+}
+
+.profile-info .name {
+    font-weight: 700;
+    font-size: 1.2rem;
+    grid-column: 1 / 2;
+}
+
+.profile-info .student-id {
+    color: #858585;
+    font-weight: 400;
+    font-size: 0.85rem;
+    grid-column: 1 / 2;
+    margin-top: -12px;
+}
+
+.profile-info div {
+    font-weight: 600;
+}
+
+.profile-info .label {
+    color: #595959;
+    font-weight: 600;
+    font-size: 0.8rem;
+}
+
+.profile-info .value {
+    font-weight: 400;
+    color: #2d2d2d;
+}

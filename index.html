@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="UI.css" />
+</head>
+
+<body>
+    <div class="container">
+        <nav class="sidebar" aria-label="Main navigation">
+            <div class="logo">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path d="M12 2L3 7v10l9 5 9-5V7z"></path>
+                </svg>
+                EduBoard
+            </div>
+            <div class="nav" role="menu">
+                <button class="active" role="menuitem" aria-current="page">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <path d="M3 13h2v-2H3v2zm4 0h14v-2H7v2zm0 5h14v-2H7v2zM3 18h2v-2H3v2zm0-10v2h18v-2H3z" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    Dashboard
+                </button>
+                <a href="#" role="menuitem" aria-label="Subjects">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <path d="M6 6h12v2H6zm0 5h12v2H6zm0 5h8v2H6z" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    Subjects
+                </a>
+                <a href="#" role="menuitem" aria-label="Attendance">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2" stroke-linejoin="round" stroke-linecap="round" />
+                        <path d="M16 2v4M8 2v4M3 10h18" stroke-linejoin="round" stroke-linecap="round" />
+                    </svg>
+                    Attendance
+                </a>
+                <a href="#" role="menuitem" aria-label="Profile">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <circle cx="12" cy="7" r="4" stroke-linejoin="round" stroke-linecap="round" />
+                        <path d="M5.5 21a8.38 8.38 0 0113 0" stroke-linejoin="round" stroke-linecap="round" />
+                    </svg>
+                    Profile
+                </a>
+                <button class="settings" aria-label="Settings">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <circle cx="12" cy="12" r="3" stroke-linejoin="round" stroke-linecap="round" />
+                        <path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 11-2.83 2.83l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 11-4 0v-.09a1.65 1.65 0 00-1-1.51 1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 11-2.83-2.83l.06-.06a1.65 1.65 0 00.33-1.82 1.65 1.65 0 00-1.51-1H3a2 2 0 110-4h.09a1.65 1.65 0 001.51-1 1.65 1.65 0 00-.33-1.82L4.12 7a2 2 0 112.83-2.83l.06.06a1.65 1.65 0 001.82.33h.09a1.65 1.65 0 001-1.51V3a2 2 0 114 0v.09c0 .67.26 1.29.72 1.75z" stroke-linejoin="round" stroke-linecap="round" />
+                    </svg>
+                    Settings
+                </button>
+            </div>
+        </nav>
+
+        <main>
+            <header>
+                <div>
+                    <h1>Student Dashboard</h1>
+                    <p>Welcome back, Sri Ram!</p>
+                </div>
+                <div class="user-info" role="region" aria-label="User profile and notifications">
+                    <button class="notification" aria-label="Notifications">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M18 8a6 6 0 10-12 0c0 7-3 9-3 9h18s-3-2-3-9" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        <span class="badge"></span>
+                    </button>
+                    <div class="profile-pic" aria-hidden="true">
+                        <img class="pic" src="https://res.cloudinary.com/dhwydorji/image/upload/v1682613330/one_py9gqn.png" />
+                    </div>
+                    <div>
+                        <div class="name">Sri Ram</div>
+                        <div class="id">CS2021045</div>
+                    </div>
+                </div>
+            </header>
+
+            <section class="cards" aria-label="Summary cards">
+                <div class="card blue-gradient" aria-labelledby="gpa-label">
+                    <div class="title" id="gpa-label">Current GPA</div>
+                    <div class="number">3.85</div>
+                    <div class="subtext">Out of 4.0</div>
+                </div>
+                <div class="card green-gradient" aria-labelledby="attendance-label">
+                    <div class="title" id="attendance-label">Attendance</div>
+                    <div class="number">92%</div>
+                    <div class="subtext">This semester</div>
+                </div>
+                <div class="card orange-gradient" aria-labelledby="assignments-label">
+                    <div class="title" id="assignments-label">Assignments Due</div>
+                    <div class="number">3</div>
+                    <div class="subtext">This week</div>
+                </div>
+                <div class="card blue-gradient" aria-labelledby="credits-label">
+                    <div class="title" id="credits-label">Total Credits</div>
+                    <div class="number">142</div>
+                    <div class="subtext">Completed</div>
+                </div>
+            </section>
+
+            <section class="progress-deadline">
+                <section class="subject-progress" aria-labelledby="subject-progress-label">
+                    <h2 id="subject-progress-label">
+                        <svg width="20" height="20" fill="#0a56a2" aria-hidden="true" focusable="false" style="margin-right:8px;" viewBox="0 0 24 24">
+                            <path d="M18 4h-3V3a1 1 0 00-2 0v1H6a2 2 0 00-2 2v14a1 1 0 002 0V6h7v14a1 1 0 002 0V6h3a2 2 0 002-2V6h-3V4z"></path>
+                        </svg> Subject Progress
+                    </h2>
+
+                    <div class="progress-bar-container" aria-label="Data Structures progress: 85%" role="region">
+                        <div class="progress-title">Data Structures<span class="grade A" aria-label="Grade A">A</span></div>
+                        <div class="credits">4 Credits</div>
+                        <div class="progress-bar-bg" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="85">
+                            <div class="progress-bar-fill" style="width: 85%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="progress-bar-container" aria-label="Web Development progress: 92%" role="region">
+                        <div class="progress-title">Web Development<span class="grade Aplus" aria-label="Grade A+">A+</span></div>
+                        <div class="credits">3 Credits</div>
+                        <div class="progress-bar-bg" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="92">
+                            <div class="progress-bar-fill" style="width: 92%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="progress-bar-container" aria-label="Database Systems progress: 78%" role="region">
+                        <div class="progress-title">Database Systems<span class="grade Bplus" aria-label="Grade B+">B+</span></div>
+                        <div class="credits">4 Credits</div>
+                        <div class="progress-bar-bg" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="78">
+                            <div class="progress-bar-fill" style="width: 78%;"></div>
+                        </div>
+                    </div>
+
+                    <div class="progress-bar-container" aria-label="Software Engineering progress: 88%" role="region">
+                        <div class="progress-title">Software Engineering<span class="grade A" aria-label="Grade A">A</span></div>
+                        <div class="credits">3 Credits</div>
+                        <div class="progress-bar-bg" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="88">
+                            <div class="progress-bar-fill" style="width: 88%;"></div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="upcoming-deadlines" aria-labelledby="upcoming-deadlines-label">
+                    <h2 id="upcoming-deadlines-label">
+                        <svg width="20" height="20" fill="#0a56a2" aria-hidden="true" focusable="false" style="margin-right:8px;" viewBox="0 0 24 24">
+                            <path d="M7 11h10M7 15h7M17 5v2H7V5a1 1 0 012-1h6a1 1 0 012 1zm1 7v7a2 2 0 01-2 2H8a2 2 0 01-2-2v-7" stroke="#0a56a2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg> Upcoming Deadlines
+                    </h2>
+
+                    <div class="deadline-item" tabindex="0">
+                        <div class="deadline-title">Web Dev Project <span class="priority high" aria-label="High priority">high</span></div>
+                        <div class="deadline-desc">Web Development</div>
+                        <time class="deadline-date" datetime="2024-01-15">2024-01-15</time>
+                    </div>
+
+                    <div class="deadline-item" tabindex="0">
+                        <div class="deadline-title">Database Assignment <span class="priority medium" aria-label="Medium priority">medium</span></div>
+                        <div class="deadline-desc">Database Systems</div>
+                        <time class="deadline-date" datetime="2024-01-18">2024-01-18</time>
+                    </div>
+
+                    <div class="deadline-item" tabindex="0">
+                        <div class="deadline-title">Network Lab Report <span class="priority low" aria-label="Low priority">low</span></div>
+                        <div class="deadline-desc">Computer Networks</div>
+                        <time class="deadline-date" datetime="2024-01-22">2024-01-22</time>
+                    </div>
+
+                    <div class="view-assignments" tabindex="0" role="button" aria-label="View all assignments">
+                        + View All Assignments
+                    </div>
+                </section>
+            </section>
+
+            <section class="student-profile" aria-label="Student Profile">
+                <div class="profile-pic-card" aria-hidden="true"></div>
+                <div class="profile-info">
+                    <div class="name">Sri Ram</div>
+                    <div class="student-id">CS2021045</div>
+
+                    <div class="label">Email</div>
+                    <div class="value">sri.ram@university.edu</div>
+
+                    <div class="label">College</div>
+                    <div class="value">Computer Science College</div>
+
+                    <div class="label">Department</div>
+                    <div class="value">Software Engineering</div>
+
+                    <div class="label">Academic Year</div>
+                    <div class="value">2021-2025</div>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+
+</html>
